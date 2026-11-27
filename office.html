@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NZINC Officially Establishes Its Office in Bharatpur for Zebrafish Research - Nepal Zebrafish in Nature Center (NZINC)">
+  <title>NZINC Officially Establishes Its Office - NZINC</title>
+  
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & Source Sans 3 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ==========================================================================
+       DESIGN SYSTEM & VARIABLES
+       ========================================================================== */
+    :root {
+      --primary-blue: #1b12b2;
+      --primary-hover: #120b8a;
+      --cyan-accent: #00b4d8;
+      --cyan-light: #e6f7f9;
+      --text-dark: #000000;
+      --text-body: #000000;
+      --text-muted: #111111;
+      --bg-light: #f8f9fa;
+      --bg-card: #ffffff;
+      --border-color: #e2e5ec;
+      --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --max-width: 1380px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-main);
+      color: var(--text-dark);
+      background-color: #fcfdfe;
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; height: auto; display: block; }
+    
+    .container {
+      width: min(var(--max-width), calc(100% - 60px));
+      margin-inline: auto;
+    }
+
+    /* ==========================================================================
+       EXACT NAVIGATION BAR DESIGN WITH DROPDOWNS
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background-color: #ffffff;
+      border-bottom: 1.5px solid #222222;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      height: 80px;
+      width: 100%;
+      max-width: 100%;
+      padding: 0;
+    }
+
+    .brand-section {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 0 28px;
+      height: 100%;
+      border-right: 1.5px solid #666666;
+      background: #ffffff;
+      cursor: pointer;
+    }
+
+    .brand-logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      height: 100%;
+    }
+
+    .brand-duke-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 700;
+      color: #1b12b2;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 36px;
+      flex-grow: 1;
+      height: 100%;
+    }
+
+    .nav-item {
+      position: relative;
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-item > a {
+      color: #000000;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      height: 100%;
+      padding: 0 4px;
+      transition: color 0.2s ease;
+    }
+
+    .nav-item:hover > a {
+      color: #1b12b2;
+    }
+
+    .nav-item > a span.arrow {
+      font-size: 10px;
+      color: #000000;
+      transform: translateY(1px);
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #1e1e1e;
+      min-width: 210px;
+      padding: 22px 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+      z-index: 1001;
+    }
+
+    .dropdown-menu::before {
+      content: "";
+      position: absolute;
+      top: -2px;
+      left: 35%;
+      right: 35%;
+      height: 2px;
+      background-color: #ffffff;
+    }
+
+    .nav-item:hover .dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .dropdown-menu a {
+      color: #ffffff;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 1.3;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .dropdown-menu a:hover {
+      color: #00b4d8;
+    }
+
+    .header-right {
+      padding: 0 28px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .nav-search-btn {
+      background: transparent;
+      border: none;
+      color: #1b12b2;
+      cursor: pointer;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mobile-nav-toggle {
+      display: none;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+      color: var(--primary-blue);
+    }
+
+    .mobile-nav-toggle svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    /* ==========================================================================
+       HERO SECTION
+       ========================================================================== */
+    .blog-hero {
+      position: relative;
+      height: 380px;
+      background: url('Image/office.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      color: #ffffff;
+      overflow: hidden;
+    }
+
+    .blog-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(15, 18, 25, 0.88) 0%, rgba(20, 25, 35, 0.62) 55%, rgba(0, 180, 216, 0.55) 100%);
+    }
+
+    .blog-hero-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hero-breadcrumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-main);
+      font-size: 14px;
+      font-weight: 600;
+      color: #85e8ff;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .hero-breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    .hero-title-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .blog-hero-dots {
+      font-size: 44px;
+      color: #ffffff;
+      line-height: 1;
+      letter-spacing: 4px;
+    }
+
+    .blog-hero h1 {
+      font-size: clamp(32px, 5vw, 62px);
+      font-weight: 700;
+      font-family: var(--font-serif);
+      color: #ffffff;
+      letter-spacing: -0.01em;
+      line-height: 1.12;
+    }
+
+    /* ==========================================================================
+       OFFICE INAUGURATION FEATURE & ARTICLE SECTION
+       ========================================================================== */
+    .office-article-section {
+      padding: 80px 0 70px;
+      background-color: #fcfdfe;
+    }
+
+    .office-lead-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 48px;
+      align-items: center;
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 36px;
+      box-shadow: 0 8px 30px rgba(27, 18, 178, 0.05);
+    }
+
+    .office-main-frame {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #d9dee8;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      background: #0f1219;
+    }
+
+    .office-main-frame img {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+      cursor: pointer;
+    }
+
+    .office-main-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    .office-frame-caption {
+      background: #141824;
+      color: #ffffff;
+      padding: 12px 18px;
+      font-size: 13.5px;
+      font-weight: 500;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .office-frame-caption span.location-tag {
+      color: #85e8ff;
+      font-weight: 700;
+    }
+
+    .office-story-content {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .story-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .story-badge {
+      background: var(--primary-blue);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .story-date {
+      font-size: 14px;
+      font-weight: 600;
+      color: #008fa8;
+    }
+
+    .office-story-title {
+      font-family: var(--font-serif);
+      font-size: clamp(28px, 3.2vw, 40px);
+      font-weight: 700;
+      color: var(--primary-blue);
+      line-height: 1.2;
+    }
+
+    .office-story-text {
+      font-family: var(--font-main);
+      font-size: 16.5px;
+      color: #111111;
+      line-height: 1.75;
+    }
+
+    .office-highlights-box {
+      background: var(--cyan-light);
+      border-left: 4px solid var(--primary-blue);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 4px;
+    }
+
+    .office-highlights-box h4 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary-blue);
+      margin-bottom: 6px;
+    }
+
+    .office-highlights-box ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 14.5px;
+      font-weight: 500;
+    }
+
+    .office-highlights-box ul li::before {
+      content: "• ";
+      color: var(--primary-blue);
+      font-weight: 700;
+    }
+
+    /* ==========================================================================
+       EVENT GALLERY SECTION (PROPER FRAMES FOR ALL OFFICE IMAGES)
+       ========================================================================== */
+    .office-gallery-section {
+      padding: 30px 0 80px;
+      background-color: #fcfdfe;
+    }
+
+    .section-header-bar {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 36px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid var(--border-color);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .section-header-bar h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(28px, 3.5vw, 42px);
+      font-weight: 700;
+      color: var(--primary-blue);
+      line-height: 1.15;
+    }
+
+    .section-header-bar p {
+      font-size: 15px;
+      font-weight: 600;
+      color: #008fa8;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .gallery-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+    }
+
+    .gallery-frame-card {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .gallery-frame-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(27, 18, 178, 0.09);
+    }
+
+    .gallery-img-box {
+      width: 100%;
+      height: 310px;
+      overflow: hidden;
+      position: relative;
+      background: #eef1f6;
+      cursor: pointer;
+    }
+
+    .gallery-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-frame-card:hover .gallery-img-box img {
+      transform: scale(1.04);
+    }
+
+    .gallery-caption-body {
+      padding: 18px 22px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .gallery-caption-title {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--primary-blue);
+      margin-bottom: 4px;
+    }
+
+    .gallery-caption-desc {
+      font-size: 14.5px;
+      color: #222222;
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       MEDIA COVERAGE SECTION (FRAMED CARDS WITH EXTERNAL LINKS)
+       ========================================================================== */
+    .media-coverage-section {
+      padding: 70px 0 110px;
+      background-color: #f4f7fb;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .media-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+    }
+
+    .media-card {
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1.5px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .media-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--primary-blue);
+      box-shadow: 0 14px 32px rgba(27, 18, 178, 0.1);
+    }
+
+    .media-card-img {
+      width: 100%;
+      height: 230px;
+      overflow: hidden;
+      position: relative;
+      display: block;
+    }
+
+    .media-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .media-card:hover .media-card-img img {
+      transform: scale(1.05);
+    }
+
+    .media-outlet-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: var(--primary-blue);
+      color: #ffffff;
+      font-family: var(--font-main);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 4px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .media-card-body {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .media-source-meta {
+      font-size: 13px;
+      font-weight: 700;
+      color: #008fa8;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 8px;
+    }
+
+    .media-card-title {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary-blue);
+      line-height: 1.3;
+      margin-bottom: 12px;
+      transition: color 0.2s ease;
+    }
+
+    .media-card-title a:hover {
+      color: var(--cyan-accent);
+    }
+
+    .media-card-desc {
+      font-family: var(--font-main);
+      font-size: 15px;
+      color: #111111;
+      line-height: 1.65;
+      margin-bottom: 22px;
+      flex-grow: 1;
+    }
+
+    .media-external-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      align-self: flex-start;
+      padding: 10px 18px;
+      background-color: var(--primary-blue);
+      color: #ffffff;
+      border-radius: 6px;
+      font-family: var(--font-main);
+      font-size: 14px;
+      font-weight: 700;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .media-external-btn:hover {
+      background-color: var(--primary-hover);
+      transform: translateX(3px);
+    }
+
+    /* ==========================================================================
+       LIGHTBOX MODAL FOR IMAGES
+       ========================================================================== */
+    .lightbox-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 12, 18, 0.92);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox-modal.active {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      max-width: 1050px;
+      width: 100%;
+      background: #181b24;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #33394b;
+      position: relative;
+    }
+
+    .lightbox-inner img {
+      width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      background: #0c0e14;
+    }
+
+    .lightbox-footer {
+      padding: 14px 20px;
+      color: #ffffff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .lightbox-close {
+      background: #ffffff;
+      color: #000000;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* ==========================================================================
+       SUPPORT / CONTRIBUTE / DONATE BANNER
+       ========================================================================== */
+    .support-donate-banner {
+      background-color: #212322;
+      color: #ffffff;
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .support-banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .support-heading-text {
+      font-family: var(--font-serif);
+      font-size: clamp(48px, 6.5vw, 100px);
+      font-weight: 400;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+    }
+
+    .support-heading-text .styled-help {
+      background: linear-gradient(90deg, #ffb2cc, #79b0ff, #f3cf7a, #85e8ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 500;
+    }
+
+    .donate-oval-btn {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      border: 1.5px solid #ffcc66;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-family: var(--font-main);
+      font-size: 18px;
+      font-weight: 600;
+      flex-shrink: 0;
+      transition: background 0.3s ease;
+    }
+
+    .donate-oval-btn:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    /* ==========================================================================
+       COMPACT MULTI-COLUMN THEME FOOTER (HOMOGENOUS)
+       ========================================================================== */
+    .site-footer {
+      background-color: #ffffff;
+      color: #000000;
+      padding: 30px 0 16px;
+      font-family: var(--font-serif);
+    }
+
+    .footer-grid-multi {
+      display: grid;
+      grid-template-columns: 1.5fr repeat(4, 1fr);
+      gap: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1.5px solid #cccccc;
+    }
+
+    .footer-col-brand h3 {
+      font-family: var(--font-serif);
+      font-size: 32px;
+      font-weight: 700;
+      color: #000000;
+      margin-bottom: 4px;
+      letter-spacing: 0.02em;
+    }
+
+    .footer-col-brand p.sub-org {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 600;
+      color: #000000;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+
+    .footer-contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 500;
+      color: #000000;
+      opacity: 1;
+      margin-bottom: 12px;
+    }
+
+    .footer-contact-info a {
+      color: #007b9e;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-contact-info a:hover {
+      color: #005b78;
+      text-decoration: underline;
+    }
+
+    .social-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .social-icon-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #eaf5f8;
+      color: #007b9e;
+      display: grid;
+      place-items: center;
+      transition: background 0.25s ease, transform 0.25s ease;
+    }
+
+    .social-icon-btn:hover {
+      background: #d5edf3;
+      transform: translateY(-2px);
+    }
+
+    .social-icon-btn svg {
+      width: 17px;
+      height: 17px;
+      fill: #007b9e;
+    }
+
+    .footer-column h4 {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 700;
+      color: #000000;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid #cccccc;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .footer-column ul li a {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 500;
+      color: #000000;
+      opacity: 1;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-column ul li a:hover {
+      color: #007b9e;
+    }
+
+    .footer-bottom-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 500;
+      color: #000000;
+      opacity: 1;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 992px) {
+      .office-lead-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      .footer-grid-multi {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .footer-col-brand {
+        grid-column: span 3;
+      }
+    }
+
+    /* ==========================================================================
+       MOBILE VIEW (phones): large clear type, MENU bar and accordion navigation
+       ========================================================================== */
+    @media (max-width: 768px) {
+      :root { --font-main: 'Source Sans 3', 'Source Sans Pro', -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; --font-serif: 'Source Sans 3', 'Source Sans Pro', -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; }
+      html { -webkit-text-size-adjust: 100%; }
+      body, h1, h2, h3, h4, h5, p, li, a, button, input, textarea, select, span, div { font-family: var(--font-main) !important; }
+      body { font-size: 18px; line-height: 1.65; overflow-x: hidden; }
+      img, video, iframe, svg { max-width: 100%; }
+
+      /* --- Top bar: logo + MENU --- */
+      .site-header { border-top: 4px solid #1b12b2; border-bottom: 1px solid #d5d9e6; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+      .header-inner { height: 108px; padding: 0 16px; justify-content: space-between; position: relative; }
+      .brand-section { padding: 0; border-right: none; gap: 0; flex: 1; min-width: 0; }
+      .brand-logo-wrap { gap: 12px; }
+      .brand-duke-logo { width: auto; height: 92px; max-width: 100%; border-radius: 0; object-fit: contain; flex-shrink: 0; }
+      .brand-title { display: none; }
+      .header-right { padding: 0; gap: 0; flex-shrink: 0; }
+      .nav-search-btn { display: none; }
+      .mobile-nav-toggle { display: flex; align-items: center; gap: 8px; padding: 10px 4px; font-family: var(--font-main, sans-serif); font-weight: 700; font-size: 18px; letter-spacing: .04em; color: #1b12b2; }
+      .mobile-nav-toggle::before { content: "MENU"; }
+      .mobile-nav-toggle[aria-expanded="true"]::before { content: "CLOSE"; }
+      .mobile-nav-toggle svg { width: 26px; height: 26px; }
+
+      /* --- Menu panel --- */
+      .nav-links { position: absolute; top: 100%; left: 0; right: 0; width: 100%; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0; padding: 8px 16px 24px; background: #fff; border-bottom: 3px solid #1b12b2; box-shadow: 0 14px 24px rgba(0,0,0,.18); max-height: 0; overflow: hidden; opacity: 0; visibility: hidden; height: auto; transition: max-height .35s ease, opacity .25s ease, visibility .25s ease; }
+      .nav-links.is-active { max-height: calc(100vh - 112px); overflow-y: auto; opacity: 1; visibility: visible; -webkit-overflow-scrolling: touch; }
+      .nav-item { display: block; width: 100%; height: auto; border-bottom: 1px solid #e2e5ec; }
+      .nav-item:last-child { border-bottom: none; }
+      .nav-item > a { display: flex; align-items: center; justify-content: space-between; width: 100%; height: auto; min-height: 58px; padding: 12px 6px; font-size: 22px; font-weight: 600; color: #111; white-space: normal; }
+      .nav-item.open > a { color: #1b12b2; }
+      .nav-item > a span.arrow { display: inline-block; width: 11px; height: 11px; border-right: 2.5px solid #1b12b2; border-bottom: 2.5px solid #1b12b2; transform: rotate(45deg); margin: 0 6px 4px 12px; font-size: 0; transition: transform .25s ease; }
+      .nav-item.open > a span.arrow { transform: rotate(-135deg); margin-bottom: -2px; }
+      .nav-item .dropdown-menu { position: static; transform: none; width: 100%; min-width: 0; display: none; opacity: 1; visibility: visible; background: #f4f6fb; box-shadow: none; border-radius: 0; margin: 0 0 12px; padding: 6px 0 6px 14px; gap: 0; border-left: 3px solid #c8891a; }
+      .nav-item .dropdown-menu::before { display: none; }
+      .nav-item.open .dropdown-menu { display: flex; flex-direction: column; }
+      .nav-item:hover .dropdown-menu { opacity: 1; visibility: visible; }
+      .nav-item .dropdown-menu a { display: block; padding: 13px 8px; font-size: 19px; font-weight: 600; color: #222; white-space: normal; border-bottom: 1px solid #e2e5ec; }
+      .nav-item .dropdown-menu a:last-child { border-bottom: none; }
+
+      body::after, .watermark-bg-text { display: none !important; }
+      main section { overflow-x: clip; }
+      [class*="grid"] > * { min-width: 0; }
+      main p, main h1, main h2, main h3, main li { overflow-wrap: anywhere; }
+
+      /* --- Content typography & single-column grids --- */
+      .container { width: calc(100% - 32px); }
+      .office-lead-grid { padding: 20px; }
+      .office-main-frame img { height: 260px; }
+      .gallery-grid-4, .media-grid-4 { grid-template-columns: 1fr !important; }
+      .gallery-img-box { height: 240px; }
+      .support-banner-inner { flex-direction: column; text-align: center; }
+      .donate-oval-btn { width: 140px; height: 140px; font-size: 18px; }
+
+      main p, main li, main dd, main td, main th, main blockquote { font-size: 18px !important; line-height: 1.7 !important; }
+      main h1 { font-size: clamp(32px, 9vw, 42px) !important; line-height: 1.15 !important; }
+      main h2 { font-size: clamp(26px, 7.5vw, 34px) !important; line-height: 1.2 !important; }
+      main h3 { font-size: 23px !important; line-height: 1.25 !important; }
+      main h4 { font-size: 20px !important; line-height: 1.3 !important; }
+      main section { padding-top: 48px; padding-bottom: 48px; }
+
+      /* --- Footer --- */
+      .site-footer a, .site-footer li, .site-footer p, .site-footer span, .site-footer div { font-size: 17px; }
+      .site-footer h3 { font-size: 30px; }
+      .site-footer h4 { font-size: 20px; }
+      .footer-grid-multi { grid-template-columns: 1fr !important; gap: 28px; }
+      .footer-bottom-bar { flex-direction: column; text-align: center; gap: 10px; font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- ==========================================================================
+     HEADER / NAVIGATION WITH DROPDOWNS & LOGO
+     ========================================================================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-section" aria-label="Go to Home">
+        <div class="brand-logo-wrap">
+          <img src="Image/english.png" alt="NZINC Logo" class="brand-duke-logo" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80';">
+          <span class="brand-title">NZINC</span>
+        </div>
+      </a>
+      
+      <nav class="nav-links" id="navLinks" aria-label="Main Menu">
+        <div class="nav-item">
+          <a href="index.html">Home</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="about.html" class="dropdown-toggle">About Us <span class="arrow"></span></a>
+          <div class="dropdown-menu">
+            <a href="about.html#who-we-are">Who are we?</a>
+            <a href="about.html#mission">Our Mission</a>
+            <a href="about.html#community">Why Community?</a>
+            <a href="about.html#impact">Our Impact</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="projects.html" class="dropdown-toggle">Our Work <span class="arrow"></span></a>
+          <div class="dropdown-menu">
+            <a href="projects.html#focus-areas">Focus Areas</a>
+            <a href="projects.html#projects">Projects</a>
+            <a href="projects.html#stories">Success Stories</a>
+            <a href="projects.html#initiatives">Established Initiatives</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="partners.html" class="dropdown-toggle">Partners <span class="arrow"></span></a>
+          <div class="dropdown-menu">
+            <a href="partners.html#partners">Partners</a>
+            <a href="partners.html#donors">Donors</a>
+            <a href="partners.html#affiliations">Affiliations</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#resources" class="dropdown-toggle">Resources <span class="arrow"></span></a>
+          <div class="dropdown-menu">
+            <a href="publications.html">Publications</a>
+            <a href="gallery.html">Media Library</a>
+            <a href="news.html">News</a>
+            <a href="faq.html">FAQ</a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="contact.html" class="dropdown-toggle">Get Involved <span class="arrow"></span></a>
+          <div class="dropdown-menu">
+            <a href="donate.html">Donate</a>
+            <a href="volunteer.html">Become a Volunteer</a>
+            <a href="careers.html">Careers</a>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-right">
+        <button class="nav-search-btn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <button class="mobile-nav-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+    <section class="blog-hero">
+      <div class="blog-hero-overlay"></div>
+      <div class="container blog-hero-content">
+        <div class="hero-breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="news.html">News</a>
+          <span>/</span>
+          <span>Office Inauguration</span>
+        </div>
+        <div class="hero-title-row">
+          <span class="blog-hero-dots">••</span>
+          <h1>NZINC Officially Establishes Its Office</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       FEATURED OFFICE IMAGE & OFFICIAL DESCRIPTION
+       ========================================================================== -->
+    <section class="office-article-section">
+      <div class="container">
+        <div class="office-lead-grid">
+          <!-- First Image in Proper Frame -->
+          <div class="office-main-frame">
+            <img src="Image/office.jpg"
+                 alt="Nepal Zebrafish in Nature Center (NZINC) Office Building in Bharatpur-7, Chitwan"
+                 onclick="openLightbox('Image/office.jpg', 'Nepal Zebrafish in Nature Center (NZINC) Office — Bharatpur-7, Chitwan, Nepal')">
+            <div class="office-frame-caption">
+              <span>Nepal Zebrafish in Nature Center (N-ZINC) Facility</span>
+              <span class="location-tag">Bharatpur-7, Chitwan</span>
+            </div>
+          </div>
+
+          <!-- Official Description -->
+          <div class="office-story-content">
+            <div class="story-meta-bar">
+              <span class="story-badge">Institutional Milestone</span>
+              <span class="story-date">November 27, 2026 • Bharatpur, Chitwan</span>
+            </div>
+            
+            <h2 class="office-story-title">
+              Nepal Launches Its First Institution Dedicated to Zebrafish Research
+            </h2>
+            
+            <p class="office-story-text">
+              Nepal has launched its first institution dedicated to zebrafish research, marking a significant step towards expanding scientific study of a species widely used in genetics, disease research and environmental science.
+            </p>
+            
+            <p class="office-story-text">
+              The <strong>Nepal Zebrafish in Nature Center (N-ZINC)</strong> formally opened its office in Bharatpur on Friday, bringing global research attention to a freshwater species naturally found in Nepal's southern plains.
+            </p>
+            
+            <p class="office-story-text">
+              The inauguration programme was attended by academics, researchers, government representatives and students. Agriculture and Forestry University (AFU) Vice Chancellor <strong>Prof Dr Rishiram Kattel</strong> attended as chief guest.
+            </p>
+
+            <div class="office-highlights-box">
+              <h4>Key Inauguration Highlights</h4>
+              <ul>
+                <li>First dedicated zebrafish research center established in Nepal</li>
+                <li>Chief Guest: Prof. Dr. Rishiram Kattel, Vice Chancellor, Agriculture and Forestry University (AFU)</li>
+                <li>Focus on genetics, disease modeling, toxicology, aquaculture, and native biodiversity conservation</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       INAUGURATION PHOTO GALLERY (ALL OFFICE IMAGES IN PROPER FRAMES)
+       ========================================================================== -->
+    <section class="office-gallery-section">
+      <div class="container">
+        <div class="section-header-bar">
+          <div>
+            <p>Event Documentation</p>
+            <h2>Office Inauguration &amp; Facility Gallery</h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid-4">
+          <!-- Gallery Item 1: office.jpg -->
+          <div class="gallery-frame-card">
+            <div class="gallery-img-box" onclick="openLightbox('Image/office.jpg', 'Group photo of guests, faculty members, researchers, and students during the N-ZINC Office Inauguration Ceremony in Bharatpur-7, Chitwan.')">
+              <img src="Image/office.jpg" alt="Group photo at NZINC Office Inauguration Ceremony">
+            </div>
+            <div class="gallery-caption-body">
+              <h3 class="gallery-caption-title">Inauguration Ceremony Group Photo</h3>
+              <p class="gallery-caption-desc">Academics, researchers, government representatives, and students gathered at the N-ZINC office courtyard in Bharatpur-7, Chitwan.</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 2: office1.jpeg -->
+          <div class="gallery-frame-card">
+            <div class="gallery-img-box" onclick="openLightbox('Image/office1.jpeg', 'Exterior view of the newly inaugurated Nepal Zebrafish in Nature Center (NZINC) research office in Bharatpur-7, Chitwan.')">
+              <img src="Image/office1.jpeg" alt="Exterior view of the NZINC office building">
+            </div>
+            <div class="gallery-caption-body">
+              <h3 class="gallery-caption-title">N-ZINC Research Center Premises</h3>
+              <p class="gallery-caption-desc">Front view of the newly established Nepal Zebrafish in Nature Center (N-ZINC) office and research facility.</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 3: office2.jpg -->
+          <div class="gallery-frame-card">
+            <div class="gallery-img-box" onclick="openLightbox('Image/office2.jpg', 'Chief Guest Prof. Dr. Rishiram Kattel and distinguished guests addressing the inauguration ceremony.')">
+              <img src="Image/office2.jpg" alt="Chief Guest and dignitaries at NZINC office inauguration">
+            </div>
+            <div class="gallery-caption-body">
+              <h3 class="gallery-caption-title">Dignitaries &amp; Chief Guest Session</h3>
+              <p class="gallery-caption-desc">Chief Guest AFU Vice Chancellor Prof. Dr. Rishiram Kattel alongside invited researchers and institutional leaders.</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 4: office3.jpeg -->
+          <div class="gallery-frame-card">
+            <div class="gallery-img-box" onclick="openLightbox('Image/office3.jpeg', 'Academic and student participants attending the formal opening ceremony at Bharatpur.')">
+              <img src="Image/office3.jpeg" alt="Audience and researchers at NZINC office opening">
+            </div>
+            <div class="gallery-caption-body">
+              <h3 class="gallery-caption-title">Academic &amp; Student Participation</h3>
+              <p class="gallery-caption-desc">Faculty members, young researchers, and university students participating in the inaugural programme.</p>
+            </div>
+          </div>
+
+          <!-- Gallery Item 5: office4.jpeg -->
+          <div class="gallery-frame-card">
+            <div class="gallery-img-box" onclick="openLightbox('Image/office4.jpeg', 'Chief Guest and researchers inspecting the live zebrafish aquatic housing setup inside the N-ZINC facility.')">
+              <img src="Image/office4.jpeg" alt="Inspection of zebrafish tanks inside NZINC facility">
+            </div>
+            <div class="gallery-caption-body">
+              <h3 class="gallery-caption-title">Zebrafish Aquatic Unit Inspection</h3>
+              <p class="gallery-caption-desc">Guests and researchers observing the zebrafish tanks and aquatic setup inside the N-ZINC laboratory room.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       MEDIA COVERAGE SECTION (ALL 4 NEWS LINKS IN PROPER FRAMES)
+       ========================================================================== -->
+    <section class="media-coverage-section" id="media-coverage">
+      <div class="container">
+        <div class="section-header-bar">
+          <div>
+            <p>Press &amp; Digital Media</p>
+            <h2>Media Coverage of N-ZINC Office Launch</h2>
+          </div>
+        </div>
+
+        <div class="media-grid-4">
+          <!-- Media Card 1: The Himalayan Times -->
+          <article class="media-card">
+            <a href="https://thehimalayantimes.com/science-and-tech/research-begins-in-nepal-on-fish-sharing-70-of-human-genes" target="_blank" rel="noopener noreferrer" class="media-card-img">
+              <img src="Image/office4.jpeg" alt="The Himalayan Times coverage on NZINC zebrafish research">
+              <span class="media-outlet-badge">The Himalayan Times</span>
+            </a>
+            <div class="media-card-body">
+              <div class="media-source-meta">Science &amp; Tech • Nov 27, 2026</div>
+              <h3 class="media-card-title">
+                <a href="https://thehimalayantimes.com/science-and-tech/research-begins-in-nepal-on-fish-sharing-70-of-human-genes" target="_blank" rel="noopener noreferrer">
+                  Research begins in Nepal on fish sharing 70% of human genes
+                </a>
+              </h3>
+              <p class="media-card-desc">
+                Coverage highlighting the launch of Nepal's first dedicated zebrafish research organization, international collaborations, and the scientific significance of zebrafish sharing 70% of human genes.
+              </p>
+              <a href="https://thehimalayantimes.com/science-and-tech/research-begins-in-nepal-on-fish-sharing-70-of-human-genes" target="_blank" rel="noopener noreferrer" class="media-external-btn">
+                Read on The Himalayan Times ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Media Card 2: The Rising Nepal -->
+          <article class="media-card">
+            <a href="https://www.risingnepaldaily.com/news/89104" target="_blank" rel="noopener noreferrer" class="media-card-img">
+              <img src="Image/office1.jpeg" alt="The Rising Nepal coverage on NZINC Bharatpur office">
+              <span class="media-outlet-badge">The Rising Nepal</span>
+            </a>
+            <div class="media-card-body">
+              <div class="media-source-meta">National News • Nov 27, 2026</div>
+              <h3 class="media-card-title">
+                <a href="https://www.risingnepaldaily.com/news/89104" target="_blank" rel="noopener noreferrer">
+                  Nepal gets its first dedicated Zebrafish research centre
+                </a>
+              </h3>
+              <p class="media-card-desc">
+                Report on the formal opening of the Nepal Zebrafish in Nature Center (N-ZINC) office in Bharatpur and its mission across agriculture, biodiversity, veterinary science, and environmental research.
+              </p>
+              <a href="https://www.risingnepaldaily.com/news/89104" target="_blank" rel="noopener noreferrer" class="media-external-btn">
+                Read on The Rising Nepal ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Media Card 3: Chitwan Post -->
+          <article class="media-card">
+            <a href="https://www.chitwanpost.com.np/20261127-61942" target="_blank" rel="noopener noreferrer" class="media-card-img">
+              <img src="Image/office2.jpg" alt="Chitwan Post news on Zebrafish Research Center in Chitwan">
+              <span class="media-outlet-badge">Chitwan Post</span>
+            </a>
+            <div class="media-card-body">
+              <div class="media-source-meta">Regional Press • Nov 27, 2026</div>
+              <h3 class="media-card-title">
+                <a href="https://www.chitwanpost.com.np/20261127-61942" target="_blank" rel="noopener noreferrer">
+                  चितवनमा जेब्राफिस अनुसन्धान केन्द्र स्थापना
+                </a>
+              </h3>
+              <p class="media-card-desc">
+                Detailed Nepali press coverage of the N-ZINC office inauguration ceremony in Bharatpur-7, Chitwan, attended by AFU Vice Chancellor Prof. Dr. Rishiram Kattel, faculty members, and students.
+              </p>
+              <a href="https://www.chitwanpost.com.np/20261127-61942" target="_blank" rel="noopener noreferrer" class="media-external-btn">
+                Read on Chitwan Post ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Media Card 4: Facebook Feature -->
+          <article class="media-card">
+            <a href="https://www.facebook.com/share/19yeLV6Sy2/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="media-card-img">
+              <img src="Image/office3.jpeg" alt="Social Media Feature on NZINC Office Inauguration">
+              <span class="media-outlet-badge">Social Media Coverage</span>
+            </a>
+            <div class="media-card-body">
+              <div class="media-source-meta">Facebook Highlight • Nov 27, 2026</div>
+              <h3 class="media-card-title">
+                <a href="https://www.facebook.com/share/19yeLV6Sy2/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+                  Official Inauguration Highlights &amp; Community Updates
+                </a>
+              </h3>
+              <p class="media-card-desc">
+                View photos, remarks, and community highlights from the formal office opening ceremony of the Nepal Zebrafish in Nature Center (N-ZINC) in Bharatpur.
+              </p>
+              <a href="https://www.facebook.com/share/19yeLV6Sy2/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="media-external-btn">
+                View Post on Facebook ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       SUPPORT / CONTRIBUTE / DONATE BANNER
+       ========================================================================== -->
+    <section class="support-donate-banner">
+      <div class="container support-banner-inner">
+        <h2 class="support-heading-text">
+          Everyone <span class="styled-help">can help!</span>
+        </h2>
+        <a href="donate.html" class="donate-oval-btn">
+          Donate
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+     IMAGE LIGHTBOX MODAL
+     ========================================================================== -->
+  <div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox(event)">
+    <div class="lightbox-inner" onclick="event.stopPropagation()">
+      <img id="lightboxImg" src="" alt="Enlarged view">
+      <div class="lightbox-footer">
+        <span id="lightboxCaption"></span>
+        <button class="lightbox-close" onclick="closeLightbox()">Close ✕</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+     MULTI-COLUMN THEME FOOTER (HOMOGENOUS)
+     ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid-multi">
+        <!-- Col 1: Brand, Address, Email & Socials -->
+        <div class="footer-col-brand">
+          <h3>NZINC</h3>
+          <p class="sub-org">Nepal Zebrafish in Nature Center</p>
+          <div class="footer-contact-info">
+            <span> Bharatpur-7, Chitwan, Nepal</span>
+            <span><a href="mailto:nzincnepal@gmail.com">nzincnepal@gmail.com</a></span>
+          </div>
+          <div class="social-links">
+            <a href="https://x.com/NZINC_Nepal" class="social-icon-btn" aria-label="Twitter">
+              <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/p/Nepal-Zebra-Fish-In-Nature-Center-NZINC-61596320360359/" class="social-icon-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: About & Vision -->
+        <div class="footer-column">
+          <h4>About</h4>
+          <ul>
+            <li><a href="about.html#vision">Our Vision</a></li>
+            <li><a href="about.html#mission">Mission</a></li>
+            <li><a href="about.html#why-community">Why Community?</a></li>
+            <li><a href="about.html#target-group">Target Group</a></li>
+            <li><a href="about.html#sdgs">SDG Goals</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Our Work -->
+        <div class="footer-column">
+          <h4>Our Work</h4>
+          <ul>
+            <li><a href="projects.html#initiatives">Initiatives</a></li>
+            <li><a href="projects.html#completed">Completed Projects</a></li>
+            <li><a href="projects.html#partnerships">Partnership List</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Partners -->
+        <div class="footer-column">
+          <h4>Partners</h4>
+          <ul>
+            <li><a href="partners.html#partners">Partners &amp; Collaborators</a></li>
+            <li><a href="partners.html#donors">Donors</a></li>
+            <li><a href="partners.html#affiliations">Affiliations</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 5: Support & Contact -->
+        <div class="footer-column">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="contact.html#volunteer">Become a Volunteer</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div>© 2026 Nepal Zebrafish in Nature Center (NZINC). All rights reserved.</div>
+        <div style="opacity: 1;">Dedicated to Nature, Community, and Well-being.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: Mobile Navigation Toggle & Lightbox -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', !expanded);
+      navLinks.classList.toggle('is-active');
+    });
+
+    const dropdownToggles = document.querySelectorAll('.dropdown-toggle');
+    dropdownToggles.forEach(toggle => {
+      toggle.addEventListener('click', (e) => {
+        if (window.innerWidth <= 768) {
+          e.preventDefault();
+          const parentItem = toggle.closest('.nav-item');
+          parentItem.classList.toggle('open');
+        }
+      });
+    });
+
+    function openLightbox(src, caption) {
+      const modal = document.getElementById('lightboxModal');
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').textContent = caption;
+      modal.classList.add('active');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.remove('active');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+</body>
+</html>
