@@ -34,6 +34,16 @@ html, body { overflow-x: clip; }
 .faq-list p { margin-top: 12px; line-height: 1.75; }
 .faq-list a { color: var(--primary-blue); text-decoration: underline; }
 
+.donate-how { padding: 90px 0; scroll-margin-top: 80px; }
+.donate-how-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+.donate-how h2 { font-family: var(--font-serif); font-size: clamp(30px, 3.5vw, 44px); color: var(--primary-blue); line-height: 1.15; margin-bottom: 20px; }
+.donate-how p, .donate-how li { line-height: 1.7; }
+.donate-how ol, .donate-how ul { padding-left: 24px; margin: 12px 0 20px; }
+.donate-how li { margin-bottom: 12px; }
+.donate-how a { color: var(--primary-blue); text-decoration: underline; }
+.donate-safe { padding: 16px 20px; background: var(--cyan-light, #e6f7f9); border-radius: 8px; }
+@media (max-width: 768px) { .donate-how { padding: 50px 0; } .donate-how-grid { grid-template-columns: 1fr; gap: 40px; } }
+
 .gallery-item-card img { object-position: center 60%; }
 .site-footer .footer-bottom-bar a { text-decoration: underline; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--cyan-accent); outline-offset: 3px; }

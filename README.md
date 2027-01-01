@@ -8,7 +8,7 @@
   <a href="https://www.facebook.com/p/Nepal-Zebra-Fish-In-Nature-Center-NZINC-61596320360359/">Facebook</a> ·
   <a href="https://www.instagram.com/nzinc.np/">Instagram</a> ·
   <a href="https://www.youtube.com/channel/UCfxuVDP3mzmU36dpNwls2yQ">YouTube</a> ·
-  <a href="https://www.tiktok.com/@user2081572969167">TikTok</a> ·
+  <a href="https://www.tiktok.com/@nzinc.np">TikTok</a> ·
   <a href="https://x.com/NZINC_Nepal">X</a>
 </p>
 
