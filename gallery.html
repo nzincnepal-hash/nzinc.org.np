@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Media Gallery - Nepal Zebrafish in Nature Center (NZINC)">
-  <title>Gallery - NZINC</title>
+  <title>Media Library | NZINC</title>
   
   <!-- Google Fonts: Cormorant Garamond (Serif Headers/Titles) & Plus Jakarta Sans (Clean Sans-Serif Body/Minor Text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -234,7 +233,7 @@
     .gallery-hero {
       position: relative;
       height: 380px;
-      background: url('https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+      background: none center/cover no-repeat;
       display: flex;
       align-items: center;
       color: #ffffff;
@@ -787,6 +786,14 @@
     }
   </style>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <meta name="description" content="Photos and videos from our work. Nepal Zebrafish in Nature Center (NZINC), Chitwan, Nepal.">
+  <meta property="og:title" content="Media Library | NZINC">
+  <meta property="og:description" content="Photos and videos from our work. Nepal Zebrafish in Nature Center (NZINC), Chitwan, Nepal.">
+  <meta property="og:image" content="https://nzinc.org.np/Image/nzinc-banner.jpg">
+  <meta property="og:url" content="https://nzinc.org.np/gallery.html">
+  <link rel="canonical" href="https://nzinc.org.np/gallery.html">
+  <link rel="icon" href="Image/english.png">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
 
@@ -797,7 +804,7 @@
     <div class="header-inner">
       <a href="index.html" class="brand-section" aria-label="Go to Home">
         <div class="brand-logo-wrap">
-          <img src="Image/english.png" alt="NZINC Logo" class="brand-duke-logo" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80';">
+          <img src="Image/english.png" alt="Nepal Zebrafish in Nature Center logo" class="brand-duke-logo">
           <span class="brand-title">NZINC</span>
         </div>
       </a>
@@ -806,38 +813,34 @@
         <div class="nav-item">
           <a href="index.html">Home</a>
         </div>
-
         <div class="nav-item">
           <a href="about.html" class="dropdown-toggle">About Us <span class="arrow"></span></a>
           <div class="dropdown-menu">
-            <a href="about.html#who-we-are">Who are we?</a>
+            <a href="about.html#vision">Our Vision</a>
             <a href="about.html#mission">Our Mission</a>
-            <a href="about.html#community">Why Community?</a>
-            <a href="about.html#impact">Our Impact</a>
+            <a href="about.html#sdgs">Sustainable Development Goals</a>
+            <a href="about.html#why-zebrafish">Why Wild Zebrafish?</a>
+            <a href="about.html#who-we-work-with">Who We Work With</a>
           </div>
         </div>
-
         <div class="nav-item">
           <a href="projects.html" class="dropdown-toggle">Our Work <span class="arrow"></span></a>
           <div class="dropdown-menu">
-            <a href="projects.html#focus-areas">Focus Areas</a>
-            <a href="projects.html#projects">Projects</a>
-            <a href="projects.html#stories">Success Stories</a>
-            <a href="projects.html#initiatives">Established Initiatives</a>
+            <a href="projects.html#initiatives">Research Projects</a>
+            <a href="projects.html#community">Community Programs</a>
+            <a href="projects.html#partnerships">Agreements</a>
           </div>
         </div>
-
         <div class="nav-item">
           <a href="partners.html" class="dropdown-toggle">Partners <span class="arrow"></span></a>
           <div class="dropdown-menu">
-            <a href="partners.html#partners">Partners</a>
-            <a href="partners.html#donors">Donors</a>
-            <a href="partners.html#affiliations">Affiliations</a>
+            <a href="partners.html#partners">University Partners</a>
+            <a href="partners.html#community-partners">Community Partners</a>
+            <a href="partners.html#affiliations">Registration</a>
           </div>
         </div>
-
         <div class="nav-item">
-          <a href="#resources" class="dropdown-toggle">Resources <span class="arrow"></span></a>
+          <a href="publications.html" class="dropdown-toggle" aria-current="page">Resources <span class="arrow"></span></a>
           <div class="dropdown-menu">
             <a href="publications.html">Publications</a>
             <a href="gallery.html">Media Library</a>
@@ -845,7 +848,6 @@
             <a href="faq.html">FAQ</a>
           </div>
         </div>
-
         <div class="nav-item">
           <a href="contact.html" class="dropdown-toggle">Get Involved <span class="arrow"></span></a>
           <div class="dropdown-menu">
@@ -858,12 +860,6 @@
       </nav>
 
       <div class="header-right">
-        <button class="nav-search-btn" aria-label="Search">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-        </button>
         <button class="mobile-nav-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -879,12 +875,8 @@
     <!-- ==========================================================================
        HERO SECTION
        ========================================================================== -->
-    <section class="gallery-hero">
-      <div class="gallery-hero-overlay"></div>
-      <div class="container gallery-hero-content">
-        <span class="gallery-hero-dots">••</span>
-        <h1>Gallery</h1>
-      </div>
+    <section class="page-hero" style="background-image:url('Image/FoA2.jpeg')">
+      <div class="container"><h1>Media Library</h1><p>Photos and videos from our work.</p></div>
     </section>
 
     <!-- ==========================================================================
@@ -893,67 +885,102 @@
     <section class="gallery-section">
       <div class="container">
         <div class="section-header-wrap">
-          <p class="section-kicker">Visual Archive</p>
-          <h2 class="section-main-title">Research &amp; Field Impact</h2>
+          <p class="section-kicker">Photos</p>
+          <h2 class="section-main-title">Field, Lab and Community</h2>
         </div>
 
   <div class="gallery-grid-3">
-
-  <!-- Image 1 -->
-  <div class="gallery-item-card" onclick="openLightbox(this)">
-    <img src="Image/visit1.jpeg" alt="Delegates from Duke University visiting AFU">
-    <div class="gallery-overlay-caption">
-      <h4>Delegates from Duke University at AFU</h4>
-      <span>Click to expand view ↗</span>
-    </div>
-  </div>
-
-  <!-- Image 2 -->
-  <div class="gallery-item-card" onclick="openLightbox(this)">
-    <img src="Image/visit2.jpeg" alt="MoU signing between AFU and Duke University">
-    <div class="gallery-overlay-caption">
-      <h4>MoU Signing Between AFU and Duke University</h4>
-      <span>Click to expand view ↗</span>
-    </div>
-  </div>
-
-  <!-- Image 3 -->
-  <div class="gallery-item-card" onclick="openLightbox(this)">
-    <img src="Image/visit3.jpeg" alt="Zebrafish tissue collection in the laboratory">
-    <div class="gallery-overlay-caption">
-      <h4>Laboratory Work on Zebrafish Tissue Collection</h4>
-      <span>Click to expand view ↗</span>
-    </div>
-  </div>
-
-          <!-- Image 4 -->
           <div class="gallery-item-card" onclick="openLightbox(this)">
-            <img src="Image/mou1.jpeg" alt="Zebrafish tissue collection in the laboratory">
-            <div class="gallery-overlay-caption">
-              <h4>MoU between NZINC and Agriculture and Forestry University</h4>
-              <span>Click to expand view ↗</span>
-            </div>
+            <img src="Image/rabies-4.jpg" alt="Rabies vaccination near Bharatpur Hospital" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Rabies vaccination near Bharatpur Hospital</h4><span>Click to expand view ↗</span></div>
           </div>
-
-          <!-- Image 5 -->
           <div class="gallery-item-card" onclick="openLightbox(this)">
-            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="Zebrafish Habitat Research">
-            <div class="gallery-overlay-caption">
-              <h4>Aquatic Biodiversity Fieldwork</h4>
-              <span>Click to expand view ↗</span>
-            </div>
+            <img src="Image/rabies-2.jpg" alt="Vaccinating a dog with its owner" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Vaccinating a dog with its owner</h4><span>Click to expand view ↗</span></div>
           </div>
-
-          <!-- Image 6 -->
           <div class="gallery-item-card" onclick="openLightbox(this)">
-            <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=800&q=80" alt="Youth Environmental Education">
-            <div class="gallery-overlay-caption">
-              <h4>Youth Environmental Education</h4>
-              <span>Click to expand view ↗</span>
-            </div>
+            <img src="Image/rabies-3.jpg" alt="Home visit during the rabies program" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Home visit during the rabies program</h4><span>Click to expand view ↗</span></div>
           </div>
-
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/rabies-5.jpg" alt="Street vaccination in Bharatpur" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Street vaccination in Bharatpur</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/rabies-1.jpg" alt="Calming a dog before vaccination" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Calming a dog before vaccination</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/rabies-6.jpg" alt="Vaccines carried in a cold box" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Vaccines carried in a cold box</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/field-river.jpg" alt="Cast net fishing on the river" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Cast net fishing on the river</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/field-interview.jpg" alt="Field interview beside the river" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Field interview beside the river</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/visit3.jpeg" alt="Laboratory work on zebrafish tissue collection" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Laboratory work on zebrafish tissue collection</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/office1.jpeg" alt="The NZINC office in Bharatpur-7" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>The NZINC office in Bharatpur-7</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/office4.jpeg" alt="Zebrafish tanks at the NZINC office" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Zebrafish tanks at the NZINC office</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/office.jpeg" alt="Office inauguration, November 27, 2026" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Office inauguration, November 27, 2026</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/FoA2.jpeg" alt="MoU with Far Western University" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>MoU with Far Western University</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/mid.jpeg" alt="Agreement with Mid-West University" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Agreement with Mid-West University</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/mou1.jpeg" alt="Agreement with Agriculture and Forestry University" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Agreement with Agriculture and Forestry University</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/visit1.jpeg" alt="Delegates from Duke University at AFU" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Delegates from Duke University at AFU</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/afu-duke-mou.jpg" alt="MoU signing between AFU and Duke University" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>MoU signing between AFU and Duke University</h4><span>Click to expand view ↗</span></div>
+          </div>
+          <div class="gallery-item-card" onclick="openLightbox(this)">
+            <img src="Image/FoA3.jpeg" alt="Signing the MoU with Far Western University" loading="lazy">
+            <div class="gallery-overlay-caption"><h4>Signing the MoU with Far Western University</h4><span>Click to expand view ↗</span></div>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section class="reels-section" id="reels">
+      <div class="container">
+        <p class="section-kicker">From our social media</p>
+        <h2>Zebrafish science in short videos</h2>
+        <div class="reels-grid">
+          <a class="reel-card" href="https://www.instagram.com/reel/DhjeVqpomq2/" target="_blank" rel="noopener"><img src="Image/reel-1.jpg" alt="" loading="lazy"><span>The lab fish that comes from our streams</span></a>
+          <a class="reel-card" href="https://www.instagram.com/reel/DhhcFh5SLG-/" target="_blank" rel="noopener"><img src="Image/reel-2.jpg" alt="" loading="lazy"><span>One small fish, so many names</span></a>
+          <a class="reel-card" href="https://www.instagram.com/reel/DhercKzAAW7/" target="_blank" rel="noopener"><img src="Image/reel-3.jpg" alt="" loading="lazy"><span>Can a tiny fish fight dengue?</span></a>
+          <a class="reel-card" href="https://www.instagram.com/reel/Dhd5zI1yziG/" target="_blank" rel="noopener"><img src="Image/reel-4.jpg" alt="" loading="lazy"><span>How zebrafish help find new medicines</span></a>
+          <a class="reel-card" href="https://www.instagram.com/reel/DhdYUfJyBHe/" target="_blank" rel="noopener"><img src="Image/reel-5.jpg" alt="" loading="lazy"><span>The life of a zebrafish</span></a>
+          <a class="reel-card" href="https://www.instagram.com/reel/DhelHwgSsT8/" target="_blank" rel="noopener"><img src="Image/reel-6.jpg" alt="" loading="lazy"><span>What does a thought look like?</span></a>
+          <a class="reel-card" href="https://www.instagram.com/reel/DhfbnLgSfiw/" target="_blank" rel="noopener"><img src="Image/reel-7.jpg" alt="" loading="lazy"><span>What is hurting our rivers?</span></a>
+          <a class="reel-card" href="https://www.instagram.com/reel/Dhco4dVSv3C/" target="_blank" rel="noopener"><img src="Image/reel-8.jpg" alt="" loading="lazy"><span>The wild zebrafish of Rampur, Chitwan</span></a>
+        </div>
+        <p class="reels-follow">Follow NZINC on <a href="https://www.instagram.com/nzinc.np/">Instagram</a>, <a href="https://www.facebook.com/p/Nepal-Zebra-Fish-In-Nature-Center-NZINC-61596320360359/">Facebook</a>, <a href="https://www.youtube.com/channel/UCfxuVDP3mzmU36dpNwls2yQ">YouTube</a> and <a href="https://www.tiktok.com/@user2081572969167">TikTok</a>.</p>
       </div>
     </section>
 
@@ -998,18 +1025,11 @@
             <span><a href="mailto:nzincnepal@gmail.com">nzincnepal@gmail.com</a></span>
           </div>
           <div class="social-links">
-            <a href="https://x.com/NZINC_Nepal" class="social-icon-btn" aria-label="Twitter">
-              <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </a>
-            <a href="https://www.facebook.com/p/Nepal-Zebra-Fish-In-Nature-Center-NZINC-61596320360359/" class="social-icon-btn" aria-label="Facebook">
-              <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-            </a>
-            <a href="#" class="social-icon-btn" aria-label="Instagram">
-              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            </a>
-            <a href="#" class="social-icon-btn" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-            </a>
+            <a href="https://www.facebook.com/p/Nepal-Zebra-Fish-In-Nature-Center-NZINC-61596320360359/" class="social-icon-btn" aria-label="NZINC on Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+            <a href="https://www.instagram.com/nzinc.np/" class="social-icon-btn" aria-label="NZINC on Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+            <a href="https://www.youtube.com/channel/UCfxuVDP3mzmU36dpNwls2yQ" class="social-icon-btn" aria-label="NZINC on YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg></a>
+            <a href="https://www.tiktok.com/@user2081572969167" class="social-icon-btn" aria-label="NZINC on TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.5v13.6a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.2a6.4 6.4 0 1 0 5.5 6.4V8.7a7.8 7.8 0 0 0 4.4 1.4V6.6a4.5 4.5 0 0 1-4.4-4.6z"/></svg></a>
+            <a href="https://x.com/NZINC_Nepal" class="social-icon-btn" aria-label="NZINC on X" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
           </div>
         </div>
 
@@ -1018,10 +1038,10 @@
           <h4>About</h4>
           <ul>
             <li><a href="about.html#vision">Our Vision</a></li>
-            <li><a href="about.html#mission">Mission</a></li>
-            <li><a href="about.html#why-community">Why Community?</a></li>
-            <li><a href="about.html#target-group">Target Group</a></li>
-            <li><a href="about.html#sdgs">SDG Goals</a></li>
+            <li><a href="about.html#mission">Our Mission</a></li>
+            <li><a href="about.html#sdgs">Sustainable Development Goals</a></li>
+            <li><a href="about.html#why-zebrafish">Why Wild Zebrafish?</a></li>
+            <li><a href="about.html#who-we-work-with">Who We Work With</a></li>
           </ul>
         </div>
 
@@ -1029,9 +1049,9 @@
         <div class="footer-column">
           <h4>Our Work</h4>
           <ul>
-            <li><a href="projects.html#initiatives">Initiatives</a></li>
-            <li><a href="projects.html#completed">Completed Projects</a></li>
-            <li><a href="projects.html#partnerships">Partnership List</a></li>
+            <li><a href="projects.html#initiatives">Research Projects</a></li>
+            <li><a href="projects.html#community">Community Programs</a></li>
+            <li><a href="projects.html#partnerships">Agreements</a></li>
           </ul>
         </div>
 
@@ -1039,9 +1059,9 @@
         <div class="footer-column">
           <h4>Partners</h4>
           <ul>
-            <li><a href="partners.html#partners">Partners &amp; Collaborators</a></li>
-            <li><a href="partners.html#donors">Donors</a></li>
-            <li><a href="partners.html#affiliations">Affiliations</a></li>
+            <li><a href="partners.html#partners">University Partners</a></li>
+            <li><a href="partners.html#community-partners">Community Partners</a></li>
+            <li><a href="partners.html#affiliations">Registration</a></li>
           </ul>
         </div>
 
@@ -1050,17 +1070,19 @@
           <h4>Support</h4>
           <ul>
             <li><a href="donate.html">Donate</a></li>
-            <li><a href="contact.html#volunteer">Become a Volunteer</a></li>
+            <li><a href="volunteer.html">Become a Volunteer</a></li>
+            <li><a href="careers.html">Careers</a></li>
             <li><a href="contact.html">Contact Us</a></li>
-            <li><a href="resources.html">Resources</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="faq.html">FAQ</a></li>
           </ul>
         </div>
       </div>
 
       <!-- Bottom Bar -->
       <div class="footer-bottom-bar">
-        <div>© 2026 Nepal Zebrafish in Nature Center (NZINC). All rights reserved.</div>
-        <div style="opacity: 1;">Dedicated to Nature, Community, and Well-being.</div>
+        <div>© 2026–2027 Nepal Zebrafish in Nature Center (NZINC). All rights reserved.</div>
+        <div style="opacity: 1;">Research · Conservation · Sustainability</div>
       </div>
     </div>
   </footer>
