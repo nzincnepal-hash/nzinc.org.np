@@ -1159,7 +1159,7 @@
   <meta property="og:url" content="https://nzinc.org.np/">
   <link rel="canonical" href="https://nzinc.org.np/">
   <link rel="icon" href="Image/english.png">
-  <link rel="stylesheet" href="site.css?v=film">
+  <link rel="stylesheet" href="site.css?v=20270102">
 </head>
 <body>
 
@@ -1354,10 +1354,11 @@
        ========================================================================== -->
     <section class="media-banner" id="film">
       <video class="media-banner-loop" autoplay muted loop playsinline poster="Image/video-poster.jpg" aria-hidden="true"><source src="video/nzinc-letters.mp4" type="video/mp4"></video>
-      <button type="button" class="film-play" id="filmOpen"><span aria-hidden="true">▶</span> Watch our video</button>
+      <a class="film-play" id="filmOpen" href="https://youtu.be/gefm-GH-soo"><span aria-hidden="true">▶</span> Watch our video</a>
       <dialog class="film-dialog" id="filmDialog" aria-label="What is NZINC? Video">
         <button type="button" class="film-close" id="filmClose">Close ✕</button>
-        <video id="filmVideo" controls playsinline preload="none" poster="Image/video-poster.jpg"><source src="video/what-is-nzinc.mp4?v=voice" type="video/mp4"><track kind="captions" src="video/what-is-nzinc.en.vtt?v=voice" srclang="en" label="English"></video>
+        <iframe id="filmVideo" title="What is NZINC? Nepal’s First Zebrafish Research Organization" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <p class="film-credit film-link"><a href="https://youtu.be/gefm-GH-soo" target="_blank" rel="noopener">Video not playing? Watch it on YouTube ↗</a></p>
         <p class="film-credit">Voice: elevenlabs.io · Zebrafish footage: Montero-Balaguer et al. 2009 and Hashiura et al. 2017, PLOS ONE (CC BY), colour added to the second clip · Records: GBIF.org · Music: Mixkit</p>
       </dialog>
     </section>
@@ -1692,10 +1693,10 @@
   
     // Film player: opens over the page, stops when closed
     const filmDialog = document.getElementById('filmDialog'), filmVideo = document.getElementById('filmVideo'), loopVideo = document.querySelector('.media-banner-loop');
-    document.getElementById('filmOpen').addEventListener('click', () => { filmDialog.showModal(); filmVideo.play(); });
+    document.getElementById('filmOpen').addEventListener('click', e => { e.preventDefault(); filmDialog.showModal(); filmVideo.src = 'https://www.youtube-nocookie.com/embed/gefm-GH-soo?autoplay=1&rel=0'; });
     document.getElementById('filmClose').addEventListener('click', () => filmDialog.close());
     filmDialog.addEventListener('click', e => { if (e.target === filmDialog) filmDialog.close(); });
-    filmDialog.addEventListener('close', () => filmVideo.pause());
+    filmDialog.addEventListener('close', () => filmVideo.removeAttribute('src'));
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) { loopVideo.removeAttribute('autoplay'); loopVideo.pause(); }
   </script>
 </body>
