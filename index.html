@@ -1159,7 +1159,7 @@
   <meta property="og:url" content="https://nzinc.org.np/">
   <link rel="canonical" href="https://nzinc.org.np/">
   <link rel="icon" href="Image/english.png">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=film">
 </head>
 <body>
 
@@ -1352,10 +1352,14 @@
     <!-- ==========================================================================
        MEDIA / VIDEO BANNER SECTION
        ========================================================================== -->
-    <section class="media-banner">
-      <a class="video-play-badge" href="https://www.youtube.com/channel/UCfxuVDP3mzmU36dpNwls2yQ" target="_blank" rel="noopener">
-        <span>▷</span> Watch our videos
-      </a>
+    <section class="media-banner" id="film">
+      <video class="media-banner-loop" autoplay muted loop playsinline poster="Image/video-poster.jpg" aria-hidden="true"><source src="video/nzinc-letters.mp4" type="video/mp4"></video>
+      <button type="button" class="film-play" id="filmOpen"><span aria-hidden="true">▶</span> Watch our video</button>
+      <dialog class="film-dialog" id="filmDialog" aria-label="What is NZINC? Video">
+        <button type="button" class="film-close" id="filmClose">Close ✕</button>
+        <video id="filmVideo" controls playsinline preload="none" poster="Image/video-poster.jpg"><source src="video/what-is-nzinc.mp4?v=voice" type="video/mp4"><track kind="captions" src="video/what-is-nzinc.en.vtt?v=voice" srclang="en" label="English"></video>
+        <p class="film-credit">Voice: elevenlabs.io · Zebrafish footage: Montero-Balaguer et al. 2009 and Hashiura et al. 2017, PLOS ONE (CC BY), colour added to the second clip · Records: GBIF.org · Music: Mixkit</p>
+      </dialog>
     </section>
 
     <!-- ==========================================================================
@@ -1685,6 +1689,14 @@
 
     // Auto rotate slides
     startTimer();
+  
+    // Film player: opens over the page, stops when closed
+    const filmDialog = document.getElementById('filmDialog'), filmVideo = document.getElementById('filmVideo'), loopVideo = document.querySelector('.media-banner-loop');
+    document.getElementById('filmOpen').addEventListener('click', () => { filmDialog.showModal(); filmVideo.play(); });
+    document.getElementById('filmClose').addEventListener('click', () => filmDialog.close());
+    filmDialog.addEventListener('click', e => { if (e.target === filmDialog) filmDialog.close(); });
+    filmDialog.addEventListener('close', () => filmVideo.pause());
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { loopVideo.removeAttribute('autoplay'); loopVideo.pause(); }
   </script>
 </body>
 </html>
